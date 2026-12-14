@@ -10,6 +10,11 @@ This is the whole history of the Asteroids game, newest first, written for someo
 
 *Written from the git history on 26.0918 and checked against the code of each day. From then on, each pull request carries its own entry, and it is added here automatically when the pull request merges.*
 
+## December 2026
+
+**asteroids #18: Bump cross-spawn from 7.0.3 to 7.1.2** · [PR #18](https://github.com/travis-horton/asteroids/pull/18) · merged 26.1214.0927 · v2.1.13
+- Behind the scenes: an automatic dependency update — "Bump cross-spawn from 7.0.3 to 7.1.2".
+
 ## October 2026
 
 **asteroids #17: the change log keeper, refreshed (current checkout step)** · [PR #17](https://github.com/travis-horton/asteroids/pull/17) · merged 26.1017.1357 · v2.1.12
