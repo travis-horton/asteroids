@@ -12,6 +12,9 @@ This is the whole history of the Asteroids game, newest first, written for someo
 
 ## December 2026
 
+**asteroids #20: Dependabot's updates merge themselves** · [PR #20](https://github.com/travis-horton/asteroids/pull/20) · merged 26.1214.0937 · v2.1.14
+- Behind the scenes: a new automatic job merges each library update from Dependabot as soon as it opens, then asks the change-log job to record it, so the updates keep landing without anyone clicking merge.
+
 **asteroids #18: Bump cross-spawn from 7.0.3 to 7.1.2** · [PR #18](https://github.com/travis-horton/asteroids/pull/18) · merged 26.1214.0927 · v2.1.13
 - Behind the scenes: an automatic dependency update — "Bump cross-spawn from 7.0.3 to 7.1.2".
 
