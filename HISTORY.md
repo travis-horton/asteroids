@@ -12,6 +12,9 @@ This is the whole history of the Asteroids game, newest first, written for someo
 
 ## December 2026
 
+**asteroids #21: library updates retry their merge instead of getting stuck** · [PR #21](https://github.com/travis-horton/asteroids/pull/21) · merged 26.1214.1000 · v2.1.16
+- Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
+
 **asteroids #19: Bump js-yaml from 3.14.1 to 3.15.3** · [PR #19](https://github.com/travis-horton/asteroids/pull/19) · merged 26.1214.0939 · v2.1.15
 - Behind the scenes: an automatic dependency update — "Bump js-yaml from 3.14.1 to 3.15.3".
 
